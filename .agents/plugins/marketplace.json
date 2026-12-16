@@ -1,0 +1,20 @@
+{
+  "name": "hpc-style-for-ai-local",
+  "interface": {
+    "displayName": "HPC Style for AI"
+  },
+  "plugins": [
+    {
+      "name": "hpc-style-for-ai",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Development"
+    }
+  ]
+}

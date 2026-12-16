@@ -59,6 +59,17 @@ flowchart TB
 
 支持 skill 目录的工具可复制整个 `skills/hpc-style-for-ai/`，保留入口和 references 的相对布局。其核心内容不依赖外部源码仓库或证据附录即可加载。
 
+### Codex 插件
+
+在本仓库根目录运行以下命令。Codex 插件直接加载同一份 `hpc-style-for-ai` 技能。
+
+```bash
+codex plugin marketplace add .
+codex plugin add hpc-style-for-ai@hpc-style-for-ai-local
+```
+
+新会话可以按任务自动选用该技能，也可以在 `/skills` 中选择 `hpc-style-for-ai:hpc-style-for-ai`。若你希望所有相关任务都默认使用，在 `~/.codex/AGENTS.md` 中约定 HPC 和数值计算任务先读取并使用该技能。
+
 ### DSH 插件
 
 插件按需注册 `hpc-style-for-ai`，不向全局提示词强制注入规则。适配目标是 DSH skills 服务 `0.2.1-rc.5`，Node.js 22+。

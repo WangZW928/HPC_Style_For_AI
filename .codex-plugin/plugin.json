@@ -1,0 +1,6 @@
+{
+  "name": "hpc-style-for-ai",
+  "version": "0.3.1",
+  "description": "General HPC design, implementation, optimization, and review principles.",
+  "skills": "./skills/"
+}
